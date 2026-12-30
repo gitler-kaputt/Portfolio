@@ -1,0 +1,147 @@
+.invest-device-container {
+  display: flex;
+  align-items: center;
+}
+
+@media (width <= 992px) {
+  .invest-device-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.invest-device-img {
+  height: auto;
+}
+
+@media (width > 1200px) {
+  .invest-device-img {
+    width: clamp(50rem, 46.966rem + 12.94vw, 62.5rem);
+  }
+}
+
+@media (width <= 1200px) {
+  .invest-device-img {
+    width: clamp(37.5rem, 34.466rem + 12.94vw, 50rem);
+  }
+}
+
+@media (width <= 992px) {
+  .invest-device-img {
+    width: clamp(31.25rem, 29.733rem + 6.47vw, 37.5rem);
+  }
+}
+
+@media (width > 992px) {
+  .img-wrapper::before {
+    width: 400px;
+    height: 400px;
+    filter: blur(300px);
+  }
+}
+
+@media (width <= 992px) {
+  .img-wrapper::before {
+    width: 200px;
+    height: 200px;
+    filter: blur(150px);
+  }
+}
+
+.invest-device__info-wrapper {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.invest-device__buttons-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.app-download {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  color: #fff;
+  border: 1px solid var(--main-color);
+  border-radius: 50px;
+  transition: opacity var(--transition-time);
+}
+
+.app-download:focus-visible {
+  outline: 2px solid var(--border-color);
+}
+
+.invest-device__button-icon {
+  padding: 5px;
+}
+
+@media (width > 1240px) {
+  .app-download {
+    font-size: 12px;
+  }
+
+  .invest-device__android {
+    padding: 10px 20px;
+  }
+
+  .invest-device__ios {
+    padding: 10px 45px 10px 20px;
+  }
+}
+
+@media (width <= 1240px) {
+  .app-download {
+    font-size: 10px;
+  }
+
+  .invest-device__android {
+    padding: 10px 20px;
+  }
+
+  .invest-device__ios {
+    padding: 10px 45px 10px 20px;
+  }
+}
+
+@media (width <= 992px) {
+  .invest-device-title-wrapper {
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .img-wrapper {
+    order: 2;
+  }
+
+  .invest-device__info-wrapper {
+    align-items: center;
+  }
+
+  .app-download {
+    font-size: 13px;
+  }
+
+  .invest-device__android {
+    padding: 5px 8px;
+  }
+
+  .invest-device__ios {
+    padding: 5px 35px 5px 8px;
+  }
+}
+
+@media (width <= 576px) {
+  .app-download {
+    font-size: 10px;
+  }
+}
+
+.invest-device__app-download:hover {
+  opacity: 0.8;
+}

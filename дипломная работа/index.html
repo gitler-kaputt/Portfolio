@@ -1,0 +1,634 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>graduate project</title>
+    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="shortcut icon" href="./icons/LC-fivicon-52x66.ico" type="image/x-icon">
+    <script src="https://unpkg.com/imask"></script>
+    <script defer src="./js/index.js" type="module"></script>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <button class="header__burger burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="header__menu">
+          <svg width="24" height="24">
+            <use class="burger__icon-burger" href="./icons/burger.svg"></use>
+            <use class="burger__icon-cross" href="./icons/sprite.svg#cross"></use>
+          </svg>
+        </button>
+        <a class="logo" href="#">
+          <img class="logo-img" src="./icons/logo-icon.svg" width="163" height="66" alt="Логотип Leader Classic">
+        </a>
+        <div class="header__menu-wrapper">
+        <nav id="header__menu" class="menu header__menu" aria-label="Главное меню">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="#pricing-plans">Тарифы</a></li>
+              <li class="header__menu-item">
+              <a class="header__menu-link" href="#bonus">Бонус</a></li>
+              <li class="header__menu-item">
+              <a class="header__menu-link" href="#referral-program">Реферальная</a></li>
+              <li class="header__menu-item">
+              <a class="header__menu-link" href="#contacts">Контакты</a></li>
+          </ul>
+          <div class="lang-selector--burger">
+            <img class="flag" src="./icons/lang.svg" width="30" height="30" alt="Флаг России">
+            <select class="header__language-list" name="language">
+            <option value="ru">RU</option>
+            <option value="en">EN</option>
+            <option value="de">DE</option>
+            <option value="zh">中文</option>
+            </select>
+          </div>
+        </nav>
+        </div>
+        <div class="header__controls">
+          <button class="btn btn--primary">Войти</button>
+          <button class="btn btn--secondary">Открыть счёт</button>
+        </div>
+      </div>
+    </header>
+    <main>
+    <section class="promo__bar">
+      <div class="container promo__bar-container">
+        <div class="promo__bar-wrapper">
+            <img class="promo__bar-gift-img" src="./images/gift.png" width="50" height="50" alt="Подарок">
+            <div class="promo__bar-title-wrapper">
+            <h3 class="promo__bar-title-main">Станьте миллионером с Leader Classic</h3>
+            <p class="promo__bar-title-second">Откройте счет, инвестируйте в фонды Leader Classic и получите шанс выиграть один из 100 000 000 ₽</p>
+            </div>
+            </div>
+            <div id="timer" class="promo__bar-timer">29д:24ч:0м:0c</div>
+    </section>
+    <section class="hero">
+        <div class="container hero__top-promotions">
+          <h1 class="hero__top-promotions-title"><span class="top">ТОП-5 акций</span><span class="middle">с доходностью до 10-30%</span><span class="bottom">уже в 2022 году</span></h1>
+          <div class="hero__top-promotions-arrow-wrapper">
+            <img class="hero__top-promotions-arrow" src="./icons/arrow-down.svg" width="42" height="156" alt="Изогнутая стрелка вниз">
+          <ul class="hero__top-promotions-list">
+            <li class="hero__top-promotions-item">Открытие брокерского счета за 5 минут без визита в офис</li>
+            <li class="hero__top-promotions-item">Доступ к ценным бумагам с любого устройства</li>
+            <li class="hero__top-promotions-item">Поддержка в чате 24/7</li>
+          </ul>
+          </div>
+          <div class="hero__top-promotions-controls">
+            <div class="hero__top-promotions-button-wrapper">
+              <img class="hero__top-promotions-overlay-icon" src="./icons/check-list.svg" alt="Чек лист топ акций">
+            <button class="btn btn--secondary" >Скачать ТОП-5 акций</button>
+            </div>
+            <button class="btn btn--primary">Открыть счёт</button>
+          </div>
+          <div class="hero__top-promotions-users-wrapper">
+          <img class="hero__top-promotions-users-img" src="./icons/users.svg" width="152" height="70" alt="Около 100000 пользователей">
+          <p class="hero__top-promotions-users-title">
+            <span class="top">Сейчас инвестируют</span>
+            <span class="bottom">100 000+ пользователй</span>
+          </p>
+          </div>
+        <div class="hero__top-promotions-wooden-hand-wrapper">
+          <picture>
+        <img class="hero__top-promotions-img-wooden-hand" src="./images/Wooden-Hand-iPhone-12-Pro.png" width="872" height="1149" alt="Деревянная рука держит телефон">
+      </picture>
+    </div>
+        </div>
+    </section>
+    <section class="money-abilities">
+      <div class="container money-abilities__container">
+        <div class="title-wrapper">
+          <h2 class="title-md"><span class="line-break-after">Ваши деньги</span>способны на большее
+					</h2>
+          <p class="subtitle">Сколько бы вы заработали, инвестируя <strong class="subtitle--accent">100 000 ₽</strong> год назад?</p>
+        </div>
+        <div class="slider">
+          <div class="money-abilities__markets slider-track mb">
+          <div class="money-abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/tesla.svg" alt="логотип тесла">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+83.97%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/amazon.svg" alt="логотип амазона">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+4.11%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+          </div>
+            <div class="money_abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/apple.svg" alt="логотип эпл">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+83.97%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/yandex.svg" alt="логотип яндекс">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+17.19%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/facebook.svg" alt="логотип фейсбука">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+31.32%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/microsoft.svg" alt="логотип майкрософт">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+38.99%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/tesla.svg" alt="логотип тесла">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+83.97%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/amazon.svg" alt="логотип амазона">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+4.11%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money_abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/apple.svg" alt="логотип эпл">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+26.36%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/yandex.svg" alt="логотип яндекс">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+17.19%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/tesla.svg" alt="логотип тесла">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+83.97%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/amazon.svg" alt="логотип амазона">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+4.11%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+          </div>
+            <div class="money_abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/apple.svg" alt="логотип эпл">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+83.97%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/yandex.svg" alt="логотип яндекс">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+17.19%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide card-down">
+            <img class="market-icon" src="./icons/money-abilities.icons/facebook.svg" alt="логотип фейсбука">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+31.32%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+            <div class="money-abilities__market slide">
+            <img class="market-icon" src="./icons/money-abilities.icons/microsoft.svg" alt="логотип майкрософт">
+          <div class="money-abilities__investment">
+            <div class="percentage-investment">+38.99%</div>
+            <div class="income-investment">+72.000₽</div>
+            </div>
+            </div>
+        </div>
+        </div>
+      <div class="catalog__container">
+      <p class="subtitle">И еще более 10 000 других ценных бумаг доступно в каталоге</p>
+      <button class="btn btn--secondary">Получить каталог</button>
+      </div>
+      </div>
+    </section>
+    <section class="tools">
+      <div class="tools__title-wrapper">
+        <h3 class="title-md">Большой выбор инструментов</h3>
+      </div>
+        <div class="container tools__article-wrapper">
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/forex.svg" alt="иконка форекс">
+            </div>
+            <h3 class="tool-title">Forex</h3>
+    <p class="tool-desc">Trade 70 major, minor & exotic currency pairs with competitive trading conditions.</p>
+          </article>
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/metals.svg" alt="иконка металла">
+            </div>
+            <h3 class="tool-title">Metals</h3>
+    <p class="tool-desc">Trade metal commodities such as Gold, Silver & Platinum.</p>
+          </article>
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/indices.svg" alt="иконка индекса">
+            </div>
+            <h3 class="tool-title">Indices</h3>
+    <p class="tool-desc">Trade Major and Minor Index CFDs Spot and Futures from around the globe.</p>
+          </article>
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/cryptocurrencies.svg" alt="иконка криптовалюты">
+            </div>
+            <h3 class="tool-title">Cryptocurrencies</h3>
+    <p class="tool-desc">Trade Bitcoin, Ether, Doge & more crypto & altcoin CFDs.</p>
+          </article>
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/shares.svg" alt="иконка обмена">
+            </div>
+            <h3 class="tool-title">Shares</h3>
+    <p class="tool-desc">Hundreds of public companies from the US, UK, France & Germany available to trade.</p>
+          </article>
+          <article class="tools__card">
+            <div class="tool-icon-wrapper">
+              <img class="tool-icon" src="./icons/tools.icons/energies.svg" alt="иконка энергии">
+            </div>
+            <h3 class="tool-title">Energies</h3>
+    <p class="tool-desc">Discover opportunities on UK & US Crude Oil, as well as Natural Gas Spot and Future CFDs.</p>
+          </article>
+        </div>
+    </section>
+    <section class="investment">
+      <div class="container investment__container">
+        <div class="title-wrapper">
+          <h2 class="title-md">Инвестиции доступные каждому</h2>
+          <p class="subtitle"><span class="line-break-after">Простой сервис с подсказками и</span>поддержкой 24/7 на каждом этапе</p>
+        </div>
+        <div class="investment__articles-wrapper">
+          <article class="investment__article" style="background-image: url('./icons/investment-numbers/1.svg');">
+          <p class="investment__step">Шаг 1</p>
+          <h3 class="investment__title-xs-first title-xs"><span class="line-break-after">Заполнить</span><span class="line-break-after">регистрационную</span>анкету</h3>
+          <p class="card-disc">Нужно указать основные данные о себе: имя, номер телефона, e-mail и пароль для входа.</p>
+          </article>
+          <article class="investment__article" style="background-image: url('./icons/investment-numbers/2.svg');">
+          <p class="investment__step">Шаг 2</p>
+          <h3 class="investment__title-xs title-xs"><span class="line-break-after">Внести деньги</span>на счет</h3>
+          <p class="card-disc">Вы можете использовать несколько платежных систем для пополнения депозита, включая систему MidexPay и кошелек Bitcoin.</p>
+          </article>
+          <article class="investment__article" style="background-image: url('./icons/investment-numbers/3.svg');">
+          <p class="investment__step">Шаг 3</p>
+          <h3 class="investment__title-xs title-xs"><span class="line-break-after">Приступить</span>к онлайн-трейдингу</h3>
+          <p class="card-disc">Вы можете использовать несколько платежных систем для пополнения депозита, включая систему MidexPay и кошелек Bitcoin.</p>
+          </article>
+        </div>
+        </div>
+    </section>
+    <section class="bonus">
+         <div class="bonus__gifts">
+          <div class="gift gift--left"></div>
+          <div class="gift gift--right"></div>
+        </div>
+        <div class="title-wrapper">
+          <img class="bonus__big-title" src="./icons/bonus.icons/bonus.svg" alt="бонус">
+          <h2 class="title-md"><span class="line-break-after">Каждый достоин</span>второго шанса</h2>
+          <p class="subtitle"><span class="line-break-after">Купите свои первые акции без риска, мы вернем</span>вам 100$ на счет в случае проигрыша</p>
+          <div class="bonus__buttons-wrapper mb">
+            <button class="btn btn--secondary">Получить бонус</button>
+            <button class="btn btn--primary">Открыть демо счет</button>
+          </div>
+        </div>
+    </section>
+    <section class="costumers-invest">
+      <div class="container costumers-invest__container mb">
+        <h2 class="costumers-invest__title title-md"><span class="line-break-after">100 000+ клиентов уже</span>инвестируют с нами</h2>
+        <div class="container costumers-invest__cards-wrapper">
+          <a class="costumers-invest__card-link" href="#">
+          <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/europe.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Представительство</span>компании в Европе</h3>
+             <p class="card-disc card-text-element card-text-element-top">В разных странах мира компания открывает собственные представительства.</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+           <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/funds.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Мгновенный ввод</span>и вывод средств</h3>
+             <p class="card-disc card-text-element card-text-element-top">0% комиссия с депозита</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+          <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/leverage.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Кредитное плечо</span>до 1:1000</h3>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+           <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/time.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Время выполнения</span>заказа - 30 мс</h3>
+             <p class="card-disc card-text-element card-text-element-top">Средний показатель по отрасли - 500 мс</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+          <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/trading-instruments.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">250 торговых</span> инструментов</h3>
+             <p class="card-disc card-text-element card-text-element-bottom">Валютные пары, акции, металлы, индексы, облигации</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+           <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/currency.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Счета в евро, рублях,</span>долларах США</h3>
+             <p class="card-disc card-text-element card-text-element-bottom">Пополните свой счет и сэкономьте на сборах за конвертацию</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+          <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/bonus-15.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">15% бонус на</span> первый депозит</h3>
+             <p class="card-disc card-text-element card-text-element-bottom">Может использоваться в торговле и во время просадки</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+          <a class="costumers-invest__card-link" href="#">
+           <div class="costumers-invest__card">
+              <img class="costumers-invest__icon" src="./icons/costumers-invest/MTS.svg" alt="иконка планеты">
+             <h3 class="title-xs card-text-element"><span class="line-break-after">Инновационная</span> <span class="line-break-after">торговая</span>платформа МТ5</h3>
+             <p class="card-disc card-text-element card-text-element-top">Доступно на IOS и Android</p>
+             </div>
+              <p class="card-link card-text-element" style="text-decoration: underline;">Подробнее </p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="investment-portfolio">
+      <div class="container investment-portfolio__wrapper">
+      <div class="investment-portfolio__gauge">
+        <svg viewBox="0 0 600 600">
+          <defs>
+             <linearGradient id="arcGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a1e28d" />   
+              <stop offset="100%" stop-color="#23503d" />
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+            </filter>
+            </defs>
+           <path class="investment-portfolio__gauge-bg" d="M 300 550 A 250 250 0 0 1 300 50" />
+           <path id="fill" class="investment-portfolio__gauge-fill" d="M 300 550 A 250 250 0 0 1 300 50" stroke="url(#arcGradient)" 
+        filter="url(#glow)" />/>
+        </svg>
+        <div class="investment-portfolio__gauge-content">
+        <span class="investment-portfolio__profitability">Доходность</span>
+        <span id="percent" class="investment-portfolio__percent">до 0%</span>
+        <span id="risk" class="investment-portfolio__risk">Низкий риск</span>
+        <input class="investment-portfolio__slider" type="range" id="slider" min="0" max="100" value="5">
+        <div class="investment-portfolio__controls">
+          <label class="investment-portfolio__radio-label">
+          <input type="radio" name="strategy" checked>
+          <span class="investment-portfolio__radio-circle"></span>
+          <span class="investment-portfolio__radio-text">Управляю деньгами сам</span>
+          </label>
+          <label class="investment-portfolio__radio-label">
+          <input type="radio" name="strategy">
+          <span class="investment-portfolio__radio-circle"></span>
+          <span class="investment-portfolio__radio-text">Доверяю управление</span>
+          </label>
+        </div>
+        </div>
+      </div>
+      <div class="investment-portfolio__container">
+        <div class="investment-portfolio__title-wrapper title-wrapper-aside">
+        <h2 class="title-md">Подберите индивидуальный инвестиционный портфель</h2>
+        <p class="subtitle">Покупайте российские и иностранные акции, облигации, валюту и другие продукты в простом и удобном мобильном приложении для iOS и Android</p>
+        <button class="btn btn--secondary">Получить портфель</button>
+        </div>
+      </div>
+      </div>
+      <div class="investment-portfolio__list mb">
+        <div class="investment-portfolio__title-wrapper">
+        <h3 class="investment-portfolio__list-title title-md">60 000</h3>
+        <p class="subtitle">Активных инвесторов</p>
+        </div>
+        <div class="investment-portfolio__title-wrapper">
+        <h3 class="investment-portfolio__list-title title-md">150+</h3>
+        <p class="subtitle">Торговых инструментов</p>
+        </div>
+        <div class="investment-portfolio__title-wrapper">
+        <h3 class="investment-portfolio__list-title title-md">183 000 USD</h3>
+        <p class="subtitle"><span class="line-break-after">Финансовый результат</span>одного из инвесторов</p>
+        </div>
+      </div>
+    </section>
+    <section class="invest-device">
+      <div class="container invest-device-container mb">
+      <div class="title-wrapper-aside">
+        <h2 class="title-md"><span class="line-break-after">Инвестируйте</span>с телефона</h2>
+        <p class="subtitle">Покупайте российские и иностранные акции, облигации, валюту и другие продукты в простом и удобном мобильном приложении для iOS и Android.</p>
+      </div>
+      <div class="img-wrapper">
+      <img class="invest-device-img" src="./images/invest-device.webp" alt="Инвестируйте с любого устройства">
+      </div>
+      </div>
+      <div class="container invest-device-container mb">
+        <div class="img-wrapper">
+      <img class="invest-device-img" src="./images/invest-iPhone-device.webp" alt="Инвестируйте с любого устройства">
+      </div>
+      <div class="invest-device__info-wrapper mb">
+      <div class="title-wrapper-aside">
+        <h2 class="title-md"><span class="line-break-after">Инвестируйте</span>с телефона</h2>
+        <p class="subtitle">Покупайте российские и иностранные акции, облигации, валюту и другие продукты в простом и удобном мобильном приложении для iOS и Android.</p>
+      </div>
+      <div class="invest-device__buttons-wrapper">
+        <button class="invest-device__ios app-download">
+          <img class="invest-device__button-icon" src="./icons/IOS.svg" alt="иконка iOS">
+          Скачать для IOS
+        </button>
+        <button class="invest-device__android app-download">
+          <img class="invest-device__button-icon" src="./icons/android.svg" alt="иконка iOS">
+          Скачать для Android
+        </button>
+      </div>
+      </div>
+      </div>
+    </section>
+    <section class="lC__faq">
+      <div class="container lC__faq-container mb">
+      <div class="lC__faq-info-wrapper">
+      <div class="title-wrapper-aside">
+        <h2 class="title-md"><span class="line-break-after">Мне только</span>спросить</h2>
+        <p class="subtitle">Собрали в подсказках ответы на популярные вопросы об инвестициях и сервисе</p>
+        </div>
+        <button class="btn btn--secondary">Получить консультацию</button>
+      </div>
+      <div class="lC__faq-wrapper">
+						<details class="faq" name="faq">
+							<summary class="faq__question">
+								Есть ли плата за обслуживание?
+							</summary>
+							<p class="faq__answer">
+								нет
+							</p>
+						</details>
+						<details class="faq" name="faq">
+							<summary class="faq__question">
+								Как вывести деньги со счёта?
+							</summary>
+							<p class="faq__answer">
+								Иш
+							</p>
+						</details>
+						<details class="faq" name="faq">
+							<summary class="faq__question">
+								Какие налоги?
+							</summary>
+							<p class="faq__answer">
+								Все. Даже за этот вопрос
+							</p>
+						</details>
+						<details class="faq" name="faq">
+							<summary class="faq__question">
+								Где хранятся деньги?
+							</summary>
+							<p class="faq__answer">
+								у меня
+							</p>
+						</details>
+            <details class="faq" name="faq">
+							<summary class="faq__question">
+								Как открыть счёт?
+							</summary>
+							<p class="faq__answer">
+								счет открыть? ты либо бухгалтер или вор. Кто из них?
+							</p>
+						</details>
+            <details class="faq" name="faq">
+							<summary class="faq__question">
+								Как пополнить счёт?
+							</summary>
+							<p class="faq__answer">
+								не придумала
+							</p>
+						</details>
+            <details class="faq" name="faq">
+							<summary class="faq__question">
+								Что купить?
+							</summary>
+							<p class="faq__answer">
+								ты это мне?
+							</p>
+						</details>
+      </div>
+      </div>
+    </section>
+    <section class="application">
+      <div class="container application__container mb">
+        <h2 class="title-md">Оставьте заявку на открытие счёта</h2>
+        <div class="application__steps-wrapper">
+          <div class="application__step">
+            <div class="application__step-img step-one">
+              <img class="step-img" src="./icons/application-steps.icons/step-1.svg" alt="заполните заявку онлайн">
+              <span class="badge">1</span>
+            </div>
+            <div class="application__step-title-wrapper">
+            <h3 class="title-xs"><span class="line-break-after">Заполните заявку</span>онлайн</h3>
+            <p class="application__subtitle card-disc">Необходимо: имя, номер телефона, e-mail и пароль для входа.</p>
+            </div>
+          </div>
+          <img class="application__arrow-1-2" src="./icons/application-steps.icons/step-arrow.svg" alt="стрелка которая указывает на следущий шаг">
+          <div class="application__step">
+            <div class="application__step-img step-two">
+              <img class="step-img" src="./icons/application-steps.icons/step-2.svg" alt="откроем счет за 5 минут">
+              <span class="badge">2</span>
+            </div>
+            <div class="application__step-title-wrapper">
+            <h3 class="title-xs"><span class="line-break-after">Откроем счет</span>за 5 минут</h3>
+            <p class="application__subtitle card-disc">Вы можете использовать несколько платежных систем для пополнения депозита, включая систему MidexPay и кошелек Bitcoin.</p>
+            </div>
+          </div>
+           <img class="application__arrow-2-3" src="./icons/application-steps.icons/step-arrow.svg" alt="стрелка которая указывает на следущий шаг">
+          <div class="application__step">
+           <div class="application__step-img step-three">
+              <img class="step-img" src="./icons/application-steps.icons/step-3.svg" alt="Пополните счёт и начните инвестировать">
+              <span class="badge">3</span>
+            </div>
+            <div class="application__step-title-wrapper">
+            <h3 class="title-xs"><span class="line-break-after">Пополните счёт</span>и начните инвестировать</h3>
+            <p class="application__subtitle card-disc">Сразу после пополнения депозита будет доступна торговля через веб-терминал или мобильную платформу.</p>
+            </div>
+          </div>
+        </div>
+        <div class="application__form-wrapper">
+          <input class="application__form-input" type="text" placeholder="Ваше имя">
+          <input id="phone" class="application__form-input" type="tel" inputmode="numeric" placeholder="+7 (___) ___-__-__">
+          <input class="application__form-input" type="email" placeholder="Email">
+          <button class="btn btn--secondary" type="submit">Оставить заявку</button>
+        </div>
+      </div>
+    </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__logo-container">
+          <a class="logo" href="#">
+          <img class="logo-img" src="./icons/logo-icon.svg" width="163" height="66" alt="Логотип Leader Classic">
+          </a>
+        <div class="footer__social-media-icons">
+          <a class="social-media-icon" href="#">
+            <svg width="20" height="20">
+              <use href="./icons/social.media.icons/instagram.svg"></use>
+            </svg>
+          </a>
+          <a class="social-media-icon" href="#">
+           <svg width="20" height="20">
+              <use href="./icons/social.media.icons/Facebook.svg"></use>
+            </svg>
+          </a>
+          <a class="social-media-icon" href="#">
+           <svg width="20" height="20">
+              <use href="./icons/social.media.icons/vk.svg"></use>
+            </svg>
+          </a>
+          <a class="social-media-icon" href="#">
+            <svg width="20" height="20">
+              <use href="./icons/social.media.icons/youtube.svg"></use>
+            </svg>
+          </a>
+        </div>
+        <p class="card-disc">Политика передачи данных</p>
+        </div>
+        <div class="footer__call-container">
+          <p class="card-disc">Звонок по России бесплатный</p>
+          <a class="footer__number" href="tel:+74952121671">8 (495) 212-16-71</a>
+          <button class="btn btn--secondary">Перезвоните мне</button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
